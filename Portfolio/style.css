@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+  background: #0b0d10;
+  color: #eaeaea;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(120deg, #d00000, #0038ff);
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  opacity: 0.85;
+  margin-top: 10px;
+}
+
+/* CONTAINER */
+.container {
+  width: min(900px, 90%);
+  margin: 40px auto;
+  display: grid;
+  gap: 20px;
+}
+
+/* PANELS */
+.panel {
+  padding: 20px;
+  border-radius: 14px;
+  background: #141821;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.panel:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.panel h2 {
+  margin-bottom: 10px;
+}
+
+/* COLOR THEMES */
+.blue {
+  border-left: 6px solid #1e5bff;
+}
+
+.red {
+  border-left: 6px solid #ff2b2b;
+}
+
+/* LISTS */
+ul {
+  padding-left: 18px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
